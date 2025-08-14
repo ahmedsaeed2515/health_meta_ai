@@ -1,0 +1,156 @@
+name: health_meta
+description: "Health Meta - Smart Healthcare App for SIC 2025 Competition"
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: any
+  firebase_core: any
+  cloud_firestore: any
+  firebase_auth: any
+  firebase_storage: any
+  firebase_messaging: any
+  flutter_local_notifications: any
+  easy_localization: any
+  provider: any
+  flutter_bloc: any
+  introduction_screen: any
+  image_picker: any
+  cached_network_image: any
+  geolocator: any
+  flutter_map: any
+  latlong2: any
+  http: any
+  shared_preferences: any
+  flutter_dotenv: any
+  intl: any
+  flutter_native_splash: any
+  flutter_launcher_icons: any
+  nested: any
+  url_launcher: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: any
+  hive_generator: any
+  build_runner: any
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/translations/
+    - assets/images/
+    - assets/icons/
+
+  fonts:
+    - family: Amiri
+      fonts:
+        - asset: assets/fonts/Amiri-Regular.ttf
+        - asset: assets/fonts/Amiri-Bold.ttf
+          weight: 700
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/Roboto-Regular.ttf
+        - asset: assets/fonts/Roboto-Bold.ttf
+          weight: 700
+
+flutter_native_splash:
+  color: "#0F1115"
+  color_dark: "#0F1115"
+  android_12:
+    color: "#0F1115"
+    icon_background_color: "#0F1115"
+  web: false
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon.png"
+  remove_alpha_ios: true
+
+
+
+#name: health_meta
+#description: "Health Meta - Smart Healthcare App for SIC 2025 Competition"
+#publish_to: "none"
+#version: 1.0.0+1
+#
+#environment:
+#  sdk: ">=3.3.0 <4.0.0"
+#
+#dependencies:
+#  flutter:
+#    sdk: flutter
+#  cupertino_icons: ^1.0.2
+#  firebase_core: ^4.0.0
+#  cloud_firestore: ^6.0.0
+#  firebase_auth: ^6.0.0
+#  firebase_storage: ^13.0.0
+#  firebase_messaging: ^16.0.0
+#  flutter_local_notifications: ^19.4.0
+#  easy_localization: ^3.0.3
+#  provider: ^6.1.1
+#  flutter_bloc: ^9.1.1
+#  introduction_screen: ^3.1.12
+#  image_picker: ^1.0.4
+#  cached_network_image: ^3.3.0
+#  geolocator: ^14.0.2
+#  flutter_map: ^8.2.1
+#  latlong2: ^0.9.0
+#  http: ^1.1.0
+#  shared_preferences: ^2.2.2
+#  flutter_dotenv: ^5.1.0
+#  intl: ^0.20.2
+#  flutter_native_splash: ^2.4.1
+#  flutter_launcher_icons: ^0.14.4
+#  nested: any
+#  url_launcher: ^6.1.10  # من القديم
+#  # أي مكتبات إضافية من القديم تم تحديثها لأحدث نسخة ممكنة
+#
+#dev_dependencies:
+#  flutter_test:
+#    sdk: flutter
+#  flutter_lints: ^6.0.0
+#  hive_generator: ^2.0.1
+#  build_runner: ^2.4.13
+#
+#flutter:
+#  uses-material-design: true
+#
+#  assets:
+#    - assets/translations/
+#    - assets/images/
+#    - assets/icons/
+#
+#  fonts:
+#    - family: Amiri
+#      fonts:
+#        - asset: assets/fonts/Amiri-Regular.ttf
+#        - asset: assets/fonts/Amiri-Bold.ttf
+#          weight: 700
+#    - family: Roboto
+#      fonts:
+#        - asset: assets/fonts/Roboto-Regular.ttf
+#        - asset: assets/fonts/Roboto-Bold.ttf
+#          weight: 700
+#
+#flutter_native_splash:
+#  color: "#0F1115"
+#  color_dark: "#0F1115"
+#  android_12:
+#    color: "#0F1115"
+#    icon_background_color: "#0F1115"
+#  web: false
+#
+#flutter_launcher_icons:
+#  android: true
+#  ios: true
+#  image_path: "assets/icon.png"
+#  remove_alpha_ios: true
